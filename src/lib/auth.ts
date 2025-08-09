@@ -42,6 +42,19 @@ export async function login(payload: LoginRequest): Promise<boolean> {
   return true;
 }
 
+export async function loginAdmin(payload: LoginRequest): Promise<boolean> {
+  const res = await fetch(`${API_BASE_URL}/auth/admin/login`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+  if (!res.ok) return false;
+  const data = (await res.json()) as AuthResponse;
+  if (!data?.token) return false;
+  setToken(data.token);
+  return true;
+}
+
 export async function registerUser(payload: RegisterRequest): Promise<boolean> {
   const res = await fetch(`${API_BASE_URL}/auth/register`, {
     method: "POST",

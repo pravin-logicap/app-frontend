@@ -26,24 +26,26 @@ export default function Navbar() {
       alignItems: "center",
       justifyContent: "space-between",
       padding: "0.75rem 1rem",
-      borderBottom: "1px solid #eee",
-      background: "#fff",
+      borderBottom: "1px solid #e5e7eb",
+      background: "var(--color-surface)",
       position: "sticky",
       top: 0,
       zIndex: 10,
+      boxShadow: "var(--shadow-sm)",
     }}>
       <div style={{ display: "flex", gap: "1rem", alignItems: "center" }}>
-        <Link href="/">Recruitment</Link>
+        <Link href="/" style={{ fontWeight: 700, color: "var(--color-primary)" }}>Recruitment</Link>
         <Link href="/recruitments">Listings</Link>
       </div>
       <div style={{ display: "flex", gap: "0.75rem" }}>
+        <Link href="/auth/admin">Admin Login</Link>
         {!isAuthed ? (
           <>
             <Link href="/auth/login">Login</Link>
             <Link href="/auth/register">Register</Link>
           </>
         ) : (
-          <button onClick={handleLogout} style={{ cursor: "pointer" }}>Logout</button>
+          <button onClick={handleLogout} style={{ cursor: "pointer", background: "var(--color-primary)" }}>Logout</button>
         )}
       </div>
     </nav>

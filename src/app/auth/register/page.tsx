@@ -14,6 +14,7 @@ export default function RegisterPage() {
   const [loading, setLoading] = useState(false);
 
   const onSubmit = async (e: FormEvent) => {
+    
     e.preventDefault();
     setLoading(true);
     setError(null);
