@@ -8,7 +8,7 @@ export default function MegaMenu() {
       <div className="nav-collapse always-show">
         <ul className="tb-megamenu-nav nav level-0 items-14">
           <li className="tb-megamenu-item level-1 mega">
-            <a href="https://elementary.assam.gov.in/" target="_blank" rel="noreferrer">Main</a>
+            <a href="" target="_blank" rel="noreferrer">Main</a>
           </li>
           <li className="tb-megamenu-item level-1 mega active active-trail">
             <Link href="/">
@@ -30,7 +30,7 @@ export default function MegaMenu() {
                           <a href="/information-services/recruitment-notice">Recruitment Notice</a>
                         </li>
                         <li className="tb-megamenu-item level-2 mega">
-                          <a href="/information-services/governmentprovincialised-elementary-schools">Govt/Provincialised Schools</a>
+                          <Link href="/school/prn-login">Govt/Provincialised Schools</Link>
                         </li>
                         <li className="tb-megamenu-item level-2 mega">
                           <a href="/information-services/sub-ordinate-offices-of-elementary-education">Sub-ordinate Offices</a>
