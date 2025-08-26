@@ -36,6 +36,7 @@ export default function Navbar() {
       <div style={{ display: "flex", gap: "1rem", alignItems: "center" }}>
         <Link href="/" style={{ fontWeight: 700, color: "var(--color-primary)" }}>Recruitment</Link>
         <Link href="/recruitments">Listings</Link>
+        <Link href="/auth/ad-login" style={{ fontWeight: 700, color: "var(--color-primary)" }}>Ad Login</Link>
       </div>
       <div style={{ display: "flex", gap: "0.75rem" }}>
         <Link href="/auth/admin">Admin Login</Link>
